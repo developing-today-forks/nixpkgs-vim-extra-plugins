@@ -27,6 +27,7 @@
 4e554c4c/darkman.nvim
 54L1M/Oshen.nvim
 7KiLL/copybara.nvim
+987poiuytrewq/direct.nvim
 9seconds/repolink.nvim
 A7Lavinraj/fyler.nvim
 Aaronik/GPTModels.nvim
@@ -70,6 +71,7 @@ Carcuis/dap-breakpoints.nvim
 Chaitanyabsprip/present.nvim
 Chiarandini/smart-enter.nvim
 ChrisGVE/docshelf.nvim
+Christian-SC26/rex-theme.nvim
 ChuYanLon/telegram.nvim
 ChuufMaster/buffer-vacuum
 ChuufMaster/markdown-toc
@@ -659,6 +661,7 @@ gaborvecsei/cryptoprice.nvim
 gaborvecsei/memento.nvim
 gaborvecsei/usage-tracker.nvim
 gamjagoon/earlgrey.nvim
+gautambatra/perforated.nvim
 gbprod/cutlass.nvim
 gbprod/nord.nvim
 gbprod/phpactor.nvim
@@ -751,6 +754,7 @@ itsfernn/auto-gnome-theme.nvim
 itsfernn/vimtex-follow
 iwe-org/iwe.nvim
 j-morano/buffer_manager.nvim
+j4flmao/themeforge_nvim
 jaimeibanezrivera/zj-theme
 jaitd/fieldguide.nvim
 jakewvincent/mkdnflow.nvim
@@ -975,6 +979,7 @@ monaqa/dial.nvim
 mong8se/actually.nvim
 mong8se/buffish.nvim
 monkoose/matchparen.nvim
+monroedean/vimcoach
 mosheavni/yaml-companion.nvim
 gitlab:motaz-shokry/gruvbox.nvim
 moyiz/command-and-cursor.nvim
