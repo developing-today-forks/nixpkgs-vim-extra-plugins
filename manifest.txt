@@ -657,6 +657,7 @@ frans-johansson/lazy-nvim-starter
 fredrikaverpil/godoc.nvim
 fschaal/azfunc.nvim
 fuenor/JpFormat.vim
+ga2631/csvsql.nvim
 gaborvecsei/cryptoprice.nvim
 gaborvecsei/memento.nvim
 gaborvecsei/usage-tracker.nvim
@@ -1305,6 +1306,7 @@ someone-stole-my-name/yaml-companion.nvim
 sonjiku/yawnc.nvim
 sontungexpt/better-diagnostic-virtual-text
 sontungexpt/bim.nvim
+sontungexpt/mason-scout
 sontungexpt/stcursorword
 sontungexpt/stinvim
 sontungexpt/sttusline
@@ -1356,6 +1358,7 @@ tan-wei/zimablue.nvim
 tanloong/interlaced.nvim
 tanvirtin/monokai.nvim
 tanvirtin/vgit.nvim
+tariksucu/converter-studio.nvim
 tashikomaaa/neomongo.nvim
 tednguyendev/recent_rails.nvim
 tenxsoydev/karen-yank.nvim
