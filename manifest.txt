@@ -383,6 +383,7 @@ alexcloudstar/cheatsheet.nvim
 alexmozaidze/palenight.nvim
 alexmozaidze/tree-comment.nvim
 alexpasmantier/pymple.nvim
+alibi85/blade-runner.nvim
 aliou/bats.vim
 alsi-lawr/agent-term.nvim
 alsi-lawr/neotheme.nvim
@@ -423,6 +424,7 @@ ashfinal/qfview.nvim
 askfiy/nvim
 askfiy/nvim-picgo
 askfiy/visual_studio_code
+assetfeed/assetfeed.nvim
 athar-qadri/scratchpad.nvim
 athar-qadri/weather.nvim
 atomicptr/defold.nvim
@@ -554,6 +556,7 @@ cuducos/yaml.nvim
 cunderw/nvim
 cursortab/cursortab.nvim
 cvigilv/esqueleto.nvim
+cxwx/cxMathPreview.nvim
 cxwx/keysound.nvim
 cxwx/lazyUrlUpdate.nvim
 cxwx/rslime.nvim
@@ -626,6 +629,7 @@ ellisonleao/carbon-now.nvim
 ellisonleao/dotenv.nvim
 ellisonleao/glow.nvim
 ellisonleao/nvim-plugin-template
+ello-lithuania/steadfast.nvim
 embark-theme/vim
 embark-theme/vim::embark-theme
 emileferreira/nvim-strict
@@ -757,6 +761,7 @@ iwe-org/iwe.nvim
 j-morano/buffer_manager.nvim
 j4flmao/themeforge_nvim
 jaimeibanezrivera/zj-theme
+jaipandya/vimninja.nvim
 jaitd/fieldguide.nvim
 jakewvincent/mkdnflow.nvim
 jakewvincent/texmagic.nvim
@@ -790,6 +795,7 @@ jinzhongjia/LspUI.nvim
 jinzhongjia/zig-lamp
 jjuchara/obsidian-tasks.nvim
 jkeresman01/tmux-switch.nvim
+jo4086/snippet-picker.nvim
 johann2357/nvim-smartbufs
 johannww/tts.nvim
 jonathandion/web-dev.nvim
@@ -917,6 +923,7 @@ m15a/nvim-srcerite
 m4xshen/autoclose.nvim
 madskjeldgaard/reaper-nvim
 malbertzard/inline-fold.nvim
+mamb0z/project-manager.nvim
 mangelozzi/rgflow.nvim
 marekh19/meowsoot.nvim
 marilari88/twoslash-queries.nvim
@@ -1271,6 +1278,7 @@ savq/melange
 savq/paq-nvim
 saxon1964/neovim-tips
 saya-ashen/agent-workbench.nvim
+sazardev/leader
 scottmckendry/cyberdream.nvim
 sduras/duras_bridge
 seandewar/actually-doom.nvim
@@ -1385,6 +1393,7 @@ tjdevries/express_line.nvim
 tjdevries/gruvbuddy.nvim
 tjdevries/vlog.nvim
 tmillr/sos.nvim
+tnm-yes-anyidea/keyrics.nvim
 tokiory/neovim-boilerplate
 tomasky/bookmarks.nvim
 tomasky/bookmarks.nvim::bookmarks-nvim-2
