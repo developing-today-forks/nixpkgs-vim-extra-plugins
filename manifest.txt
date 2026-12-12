@@ -1178,6 +1178,7 @@ ptdewey/monalisa-nvim
 ptdewey/pendulum-nvim
 ptdewey/yankbank-nvim
 pwntester/codeql.nvim
+pyman666/agent-buffer.nvim
 qaptoR-nvim/chocolatier.nvim
 quolpr/quicktest.nvim
 qwavies/smart-backspace.nvim
