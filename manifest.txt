@@ -186,6 +186,7 @@ Mauritz8/gitstatus.nvim
 MeanderingProgrammer/markdown.nvim
 MeanderingProgrammer/render-markdown.nvim
 MeanderingProgrammer/treesitter-modules.nvim
+MikeClintonAI/zeroshot.nvim
 Mirsmog/real-icons.nvim
 MisanthropicBit/decipher.nvim
 MisanthropicBit/neotest-busted
@@ -240,6 +241,7 @@ QuentinGruber/pomodoro.nvim
 QuentinGruber/timespent.nvim
 RAprogramm/nekifoch
 RRethy/nvim-treesitter-textsubjects
+Ralpberry-Labs/neovim-starter-config
 RazikSF/lumina-themes
 RedEye-Developers/starfall.nvim
 Rimkomatic/vimtagger.nvim
@@ -535,6 +537,7 @@ cosmicbuffalo/eyeliner.nvim
 cosmicbuffalo/gem_install.nvim
 cosmicbuffalo/root_swapper.nvim
 cosmicbuffalo/super_lazy.nvim
+cosmicbuffalo/tweaker.nvim
 cpea2506/one_monokai.nvim
 cpea2506/relative-toggle.nvim
 creativenull/diagnosticls-configs-nvim
@@ -715,6 +718,7 @@ hat0uma/prelive.nvim
 hawknewton/matrix-splash.nvim
 hawknewton/termyank.nvim
 hebercosfer/floating-claude.nvim
+hebercosfer/telescope-controlk.nvim
 hedyhli/outline.nvim
 heilgar/bookmarks.nvim
 heilgar/nochat.nvim
@@ -1382,6 +1386,7 @@ theKnightsOfRohan/hexer.nvim
 themaxmarchuk/tailwindcss-colors.nvim
 themercorp/themer.lua
 theniceboy/nvim-deus
+therestlesscat/agent-review.nvim
 thesimonho/kanagawa-paper.nvim
 tiagovla/projet.nvim
 tiagovla/tokyodark.nvim
