@@ -737,6 +737,7 @@ hylang/vim-hy
 hyperb1iss/silkcircuit
 iabdelkareem/csharp.nvim
 iamt4nk/smm.nvim
+ice345/markdown-table-wrap.nvim
 idanarye/nvim-buffls
 idanarye/nvim-channelot
 idanarye/nvim-moonicipal
