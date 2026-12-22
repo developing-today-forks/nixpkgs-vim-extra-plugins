@@ -123,6 +123,7 @@ FrenzyExists/aquarium-vim
 Fymyte/rasi.vim
 GCBallesteros/NotebookNavigator.nvim
 GCBallesteros/jupytext.nvim
+GeorgeKiritsis/folio.nvim
 GeorgesAlkhouri/nvim-aider
 GnikDroy/projections.nvim
 HakonHarnes/img-clip.nvim
@@ -832,6 +833,7 @@ k2589/lluminate.nvim
 kaiuri/nvim-juliana
 kamegoro/tobira.nvim
 kana/vim-textobj-indent
+karawangdev/Karawang-theme
 karnull/only-tmux.nvim
 karnull/switchboard.nvim
 karshPrime/only-tmux.nvim
@@ -938,6 +940,7 @@ markosnarinian/fold-logging.nvim
 martuscellifaria/ahoicpp.nvim
 matbme/JABS.nvim
 mateuszwieloch/automkdir.nvim
+mathiasbrito/aineo
 mawkler/demicolon.nvim
 mawkler/hml.nvim
 mawkler/jsx-element.nvim
@@ -1032,6 +1035,7 @@ neolooong/whichpy.nvim
 netmute/foldchanged.nvim
 netmute/foldsigns.nvim
 neur1n/hyphen.nvim
+neur1n/mcursor.nvim
 neur1n/noline.nvim
 nfrid/due.nvim
 nfrid/markdown-togglecheck
@@ -1183,7 +1187,9 @@ ptdewey/monalisa-nvim
 ptdewey/pendulum-nvim
 ptdewey/yankbank-nvim
 pwntester/codeql.nvim
+pyeprog/termode.nvim
 pyman666/agent-buffer.nvim
+pyman666/loong.nvim
 qaptoR-nvim/chocolatier.nvim
 quolpr/quicktest.nvim
 qwavies/smart-backspace.nvim
@@ -1327,6 +1333,7 @@ sontungexpt/sttusline
 sontungexpt/url-open
 sontungexpt/vietnamese.nvim
 sontungexpt/witch
+sontungexpt/witch-colors
 sontungexpt/witch-line
 soulis-1256/eagle.nvim
 soulis-1256/hoverhints.nvim
