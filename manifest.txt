@@ -372,6 +372,7 @@ akinsho/dependency-assist.nvim
 akinsho/git-conflict.nvim
 akinsho/nvim-toggleterm.lua
 akioweh/lsp-document-highlight.nvim
+akyTheDev/iz.nvim
 al1-ce/just.nvim
 alanfortlink/blackjack.nvim
 alaviss/nim.nvim
@@ -613,6 +614,7 @@ dpayne/CodeGPT.nvim
 dpezto/chezmoi-template.nvim
 dracula/vim
 dracula/vim::dracula
+drealform/contrepoint.nvim
 drumandbytes/dbt-lens.nvim
 drybalka/clean.nvim
 drybalka/tree-climber.nvim
@@ -916,6 +918,7 @@ lourenci/github-colors
 luckasRanarison/clear-action.nvim
 luckasRanarison/nvim-devdocs
 luckasRanarison/tailwind-tools.nvim
+luigimorel/schemalint.nvim
 luisiacc/gruvbox-baby
 lukas-reineke/lsp-format.nvim
 lumen-oss/luarocks-tag-release
@@ -1131,6 +1134,7 @@ ok97465/ipybridge.nvim
 okram78/vahti.nvim
 okuuva/auto-save.nvim
 olexsmir/gopher.nvim
+olimorris/agentsdk.nvim
 olimorris/codecompanion.nvim
 olimorris/persisted.nvim
 olivercederborg/poimandres.nvim
@@ -1305,6 +1309,7 @@ shaeinst/roshnivim
 shaeinst/roshnivim-cs
 shaunsingh/nyoom.nvim
 shellRaining/hlchunk.nvim
+shellheim/ashaar.nvim
 sho-87/kanagawa-paper.nvim
 shortcuts/no-neck-pain.nvim
 siduck76/NvChad
@@ -1437,6 +1442,7 @@ utilyre/sentiment.nvim
 valenyala/cmp-forge-remappings
 vi-tality/neovitality
 vigoux/complementree.nvim
+vishnupeas/patagonia.nvim
 vodchella/hodur.nvim
 vshulcz/deja-vu
 vxpm/ferris.nvim
